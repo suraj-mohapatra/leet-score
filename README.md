@@ -47,6 +47,7 @@ LeetCode problem solutions organized by problem number range.
 | 203 | Remove Linked List Elements | Linked List | Completed |
 | 206 | Reverse Linked List | Linked List, Two Pointers | Completed |
 | 238 | Product of Array Except Self | Prefix and Suffix Products | Completed |
+| 268 | Missing Number | Array, Math | Completed |
 | 344 | Reverse String | Array, Two Pointers | Completed |
 | 345 | Reverse Vowels of a String | String, Two Pointers | Completed |
 | 453 | Minimum Moves to Equal Array Elements | Array, Math | Completed |
