@@ -14,3 +14,6 @@ class Solution {
     }
 }
 ```
+
+
+this is not the best appraoch..  I will use 2 pointers to get the best solution.
