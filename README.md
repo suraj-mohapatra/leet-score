@@ -66,3 +66,4 @@ LeetCode problem solutions organized by problem number range.
 | Question number | Title | Concepts used | Status |
 |---|---|---|---|
 | 4020 | Elevator Requests I | Array Traversal, Math | Completed |
+| 3452 | Sum of Good Numbers | Array Traversal | Completed |
