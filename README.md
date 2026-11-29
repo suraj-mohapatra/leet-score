@@ -54,4 +54,5 @@ LeetCode problem solutions organized by problem number range.
 | 453 | Minimum Moves to Equal Array Elements | Array, Math | Completed |
 | 462 | Minimum Moves to Equal Array Elements II | Array, Sorting, Math | Completed |
 | 541 | Reverse String II | String, Two Pointers | Completed |
+| 633 | Sum of Square Numbers | Math | Completed |
 | 829 | Consecutive Numbers Sum | Math | Completed |
