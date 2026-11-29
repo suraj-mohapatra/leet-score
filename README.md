@@ -50,6 +50,7 @@ LeetCode problem solutions organized by problem number range.
 | 268 | Missing Number | Array, Math | Completed |
 | 344 | Reverse String | Array, Two Pointers | Completed |
 | 345 | Reverse Vowels of a String | String, Two Pointers | Completed |
+| 371 | Sum of Two Integers | Bit Manipulation | Completed |
 | 453 | Minimum Moves to Equal Array Elements | Array, Math | Completed |
 | 462 | Minimum Moves to Equal Array Elements II | Array, Sorting, Math | Completed |
 | 541 | Reverse String II | String, Two Pointers | Completed |
