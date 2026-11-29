@@ -8,6 +8,7 @@ LeetCode problem solutions organized by problem number range.
 - `10-99/` - Problems 10 through 99
 - `100-999/` - Problems 100 through 999
 - `1000-9999/` - Problems 1000 through 9999
+- `others/` - Miscellaneous problems outside the numbered LeetCode ranges
 
 ## Progress
 
@@ -38,6 +39,7 @@ LeetCode problem solutions organized by problem number range.
 | 26 | Remove Duplicates from Sorted Array | Array, Two Pointers | Completed |
 | 27 | Remove Element | Array, Two Pointers | Completed |
 | 28 | Find the Index of the First Occurrence in a String | String, String Matching, Brute Force | Completed |
+| 35 | Search Insert Position | Array, Binary Search | In Progress |
 | 58 | Length of Last Word | String, String Traversal | Completed |
 | 69 | Sqrt(x) | Binary Search, Math | Completed |
 
@@ -51,9 +53,16 @@ LeetCode problem solutions organized by problem number range.
 | 268 | Missing Number | Array, Math | Completed |
 | 344 | Reverse String | Array, Two Pointers | Completed |
 | 345 | Reverse Vowels of a String | String, Two Pointers | Completed |
+| 367 | Valid Perfect Square | Binary Search, Math | Completed |
 | 371 | Sum of Two Integers | Bit Manipulation | Completed |
 | 453 | Minimum Moves to Equal Array Elements | Array, Math | Completed |
 | 462 | Minimum Moves to Equal Array Elements II | Array, Sorting, Math | Completed |
 | 541 | Reverse String II | String, Two Pointers | Completed |
 | 633 | Sum of Square Numbers | Math | Completed |
 | 829 | Consecutive Numbers Sum | Math | Completed |
+
+### Problems 1000-9999
+
+| Question number | Title | Concepts used | Status |
+|---|---|---|---|
+| 4020 | Elevator Requests I | Array Traversal, Math | Completed |
