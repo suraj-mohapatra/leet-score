@@ -57,14 +57,17 @@ LeetCode problem solutions organized by problem number range.
 | 371 | Sum of Two Integers | Bit Manipulation | Completed |
 | 453 | Minimum Moves to Equal Array Elements | Array, Math | Completed |
 | 462 | Minimum Moves to Equal Array Elements II | Array, Sorting, Math | Completed |
+| 496 | Next Greater Element I | Monotonic Stack, Hash Map | Completed |
 | 541 | Reverse String II | String, Two Pointers | Completed |
 | 633 | Sum of Square Numbers | Math | Completed |
+| 739 | Daily Temperatures | Monotonic Stack, Array | Completed |
 | 829 | Consecutive Numbers Sum | Math | Completed |
 
 ### Problems 1000-9999
 
 | Question number | Title | Concepts used | Status |
 |---|---|---|---|
-| 4020 | Elevator Requests I | Array Traversal, Math | Completed |
-| 3561 | Resulting String After Adjacent Removals | String, Stack | Completed |
+| 1762 | Buildings With an Ocean View | Array, Suffix Maximum | Completed |
 | 3452 | Sum of Good Numbers | Array Traversal | Completed |
+| 3561 | Resulting String After Adjacent Removals | String, Stack | Completed |
+| 4020 | Elevator Requests I | Array Traversal, Math | Completed |
