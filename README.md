@@ -47,6 +47,7 @@ LeetCode problem solutions organized by problem number range.
 
 | Question number | Title | Concepts used | Status |
 |---|---|---|---|
+| 136 | Single Number | Hash Set | Completed |
 | 203 | Remove Linked List Elements | Linked List | Completed |
 | 206 | Reverse Linked List | Linked List, Two Pointers | Completed |
 | 238 | Product of Array Except Self | Prefix and Suffix Products | Completed |
@@ -68,6 +69,8 @@ LeetCode problem solutions organized by problem number range.
 | Question number | Title | Concepts used | Status |
 |---|---|---|---|
 | 1762 | Buildings With an Ocean View | Array, Suffix Maximum | Completed |
+| 1961 | Check If String Is a Prefix of Array | String, Prefix, StringBuilder | Completed |
+| 2086 | Minimum Number of Buckets | Greedy, String | Completed |
 | 3452 | Sum of Good Numbers | Array Traversal | Completed |
 | 3561 | Resulting String After Adjacent Removals | String, Stack | Completed |
 | 4020 | Elevator Requests I | Array Traversal, Math | Completed |
