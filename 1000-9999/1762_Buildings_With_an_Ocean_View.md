@@ -56,7 +56,8 @@ Auxiliary space: O(N) in the worst case.
 NetApp asked this question with a diff variant.. in place of ocean there was a land mark and landmark was to the left of the building at index 0.
 also asked if you can demolish one building to maxmimizer the number of buildings
 
-
+this probelm is available on neetcode as well.. it says to use Array, Stack, Monotonic stack.
+however using Greedy + Two-Pass Array Traversal + Running Maximum we can solve it as well.. need to do
 
 
 
