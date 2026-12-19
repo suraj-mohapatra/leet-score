@@ -94,3 +94,43 @@ carefully observe the constraints and the test cases condition that says,
 the test cases are generated so that the answer will be less than or equal to 2 * 10⁹.  
   
 and long fits this case, while int result = 1 whould give overflow error... it's just that the test cases are designed to fit long range.
+
+
+the dp slution is as below .
+  
+```
+class Solution {
+    public int uniquePaths(int m, int n) {
+
+        int dp[][] = new int[m][n];
+
+        for (int i = 0; i < n; i++) {
+            dp[0][i] = 1;
+        }
+
+        for (int i = 0; i < m; i++) {
+            dp[i][0] = 1;
+        }
+
+        for (int i = 1; i < m; i++) {
+
+            for (int j = 1; j < n; j++) {
+
+                dp[i][j] = dp[i - 1][j] + dp[i][j - 1];
+
+            }
+
+        }
+
+        return dp[m - 1][n - 1];
+
+    }
+
+}
+```
+
+
+time and space 
+- Time Complexity: O(m × n) —  visited every cell once.
+- Space Complexity: O(m × n) — allocated a 2D DP array.
+

@@ -41,6 +41,7 @@ LeetCode problem solutions organized by problem number range.
 | 28 | Find the Index of the First Occurrence in a String | String, String Matching, Brute Force | Completed |
 | 35 | Search Insert Position | Array, Binary Search | In Progress |
 | 58 | Length of Last Word | String, String Traversal | Completed |
+| 62 | Unique Paths | Math, Combinations, Dynamic Programming | Completed |
 | 69 | Sqrt(x) | Binary Search, Math | Completed |
 
 ### Problems 100-999
