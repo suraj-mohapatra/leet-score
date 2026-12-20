@@ -71,6 +71,7 @@ LeetCode problem solutions organized by problem number range.
 | 633 | Sum of Square Numbers | Math | Completed |
 | 700 | Search in a Binary Search Tree | Binary Search Tree | Completed |
 | 701 | Insert into a Binary Search Tree | Binary Search Tree | Completed |
+| 724 | Find Pivot Index | Array, Prefix Sum | Completed |
 | 739 | Daily Temperatures | Monotonic Stack, Array | Completed |
 | 829 | Consecutive Numbers Sum | Math | Completed |
 
