@@ -59,6 +59,7 @@ LeetCode problem solutions organized by problem number range.
 | 238 | Product of Array Except Self | Prefix and Suffix Products | Completed |
 | 268 | Missing Number | Array, Math | Completed |
 | 270 | Closest Binary Search Tree Value | Binary Search Tree, Double Precision | Completed |
+| 283 | Move Zeroes | Array, Two Pointers | Completed |
 | 344 | Reverse String | Array, Two Pointers | Completed |
 | 345 | Reverse Vowels of a String | String, Two Pointers | Completed |
 | 367 | Valid Perfect Square | Binary Search, Math | Completed |
