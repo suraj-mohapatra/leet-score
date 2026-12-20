@@ -30,37 +30,16 @@ LeetCode problem solutions organized by problem number range.
 
 | Question number | Title | Concepts used | Status |
 |---|---|---|---|
-| 10 | Regular Expression Matching | Dynamic Programming, Recursion | Completed |
-| 11 | Container With Most Water | Two Pointers, Greedy | Completed |
 | 12 | Integer to Roman | Greedy, Hash Map | Completed |
 | 13 | Roman to Integer | String Traversal, Hash Map | Completed |
 | 14 | Longest Common Prefix | String Comparison | Completed |
 | 15 | 3Sum | Sorting, Two Pointers, Duplicate Skipping | Completed |
 | 16 | 3Sum Closest | Sorting, Two Pointers, Absolute Difference | Completed |
-| 17 | Letter Combinations of a Phone Number | Backtracking, String | Completed |
-| 18 | 4Sum | Sorting, Two Pointers | Completed |
-| 19 | Remove Nth Node From End of List | Linked List, Two Pointers | Completed |
-| 20 | Valid Parentheses | Stack, String | Completed |
 | 21 | Merge Two Sorted Lists | Linked List, Recursion / Iteration | Completed |
-| 22 | Generate Parentheses | Backtracking, Recursion | Completed |
-| 23 | Merge k Sorted Lists | Heap, Divide and Conquer | Completed |
-| 24 | Swap Nodes in Pairs | Linked List, Recursion | Completed |
-| 25 | Reverse Nodes in k-Group | Linked List, Recursion | Completed |
 | 26 | Remove Duplicates from Sorted Array | Array, Two Pointers | Completed |
 | 27 | Remove Element | Array, Two Pointers | Completed |
 | 28 | Find the Index of the First Occurrence in a String | String, String Matching, Brute Force | Completed |
-| 29 | Divide Two Integers | Bit Manipulation, Integer Arithmetic | Completed |
-| 30 | Substring with Concatenation of All Words | Hash Map, Sliding Window | Completed |
-| 31 | Next Permutation | Array, Two Pointers | Completed |
-| 32 | Longest Valid Parentheses | Stack, Dynamic Programming | Completed |
-| 33 | Search in Rotated Sorted Array | Binary Search, Array | Completed |
-| 34 | Find First and Last Position of Element in Sorted Array | Binary Search, Array | Completed |
 | 35 | Search Insert Position | Array, Binary Search | Completed |
-| 36 | Valid Sudoku | Hash Set, Matrix | Completed |
-| 37 | Sudoku Solver | Backtracking, Matrix | Completed |
-| 38 | Count and Say | Recursion, String | Completed |
-| 39 | Combination Sum | Backtracking | Completed |
-| 40 | Combination Sum II | Backtracking, Sorting | Completed |
 | 58 | Length of Last Word | String, String Traversal | Completed |
 | 62 | Unique Paths | Math, Combinations, Dynamic Programming | Completed |
 | 69 | Sqrt(x) | Binary Search, Math | Completed |
@@ -105,11 +84,9 @@ LeetCode problem solutions organized by problem number range.
 | 2086 | Minimum Number of Buckets | Greedy, String | Completed |
 | 2274 | Maximum Consecutive Floors Without Special Floors | Array, Sorting | Completed |
 | 2357 | Make Array Zero by Subtracting Equal Amounts | Hash Set | Completed |
-| 2778 | Sum of Squares of Special Elements | Array, Math | Completed |
 | 3438 | Find Valid Pair of Adjacent Digits in String | Hash Map, String | Completed |
 | 3452 | Sum of Good Numbers | Array Traversal | Completed |
 | 3561 | Resulting String After Adjacent Removals | String, Stack | Completed |
-| 3947 | Maximum Number of Items From Sale II | Greedy, Array | Completed |
 | 4020 | Elevator Requests I | Array Traversal, Math | Completed |
 
 ### Miscellaneous
