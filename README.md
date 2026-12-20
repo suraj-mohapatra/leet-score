@@ -51,8 +51,10 @@ LeetCode problem solutions organized by problem number range.
 | 136 | Single Number | Hash Set | Completed |
 | 203 | Remove Linked List Elements | Linked List | Completed |
 | 206 | Reverse Linked List | Linked List, Two Pointers | Completed |
+| 222 | Count Complete Tree Nodes | Tree, Recursion, Complete Binary Tree | Completed |
 | 238 | Product of Array Except Self | Prefix and Suffix Products | Completed |
 | 268 | Missing Number | Array, Math | Completed |
+| 270 | Closest Binary Search Tree Value | Binary Search Tree, Double Precision | Completed |
 | 344 | Reverse String | Array, Two Pointers | Completed |
 | 345 | Reverse Vowels of a String | String, Two Pointers | Completed |
 | 367 | Valid Perfect Square | Binary Search, Math | Completed |
@@ -62,6 +64,8 @@ LeetCode problem solutions organized by problem number range.
 | 496 | Next Greater Element I | Monotonic Stack, Hash Map | Completed |
 | 541 | Reverse String II | String, Two Pointers | Completed |
 | 633 | Sum of Square Numbers | Math | Completed |
+| 700 | Search in a Binary Search Tree | Binary Search Tree | Completed |
+| 701 | Insert into a Binary Search Tree | Binary Search Tree | Completed |
 | 739 | Daily Temperatures | Monotonic Stack, Array | Completed |
 | 829 | Consecutive Numbers Sum | Math | Completed |
 

@@ -62,5 +62,13 @@ however using Greedy + Two-Pass Array Traversal + Running Maximum we can solve i
 
 
 
+follow up - https://leetcode.com/discuss/post/6282370/1762-buildings-with-an-ocean-view-all-fo-26kp/  
+  
+or, 
+
+
+
+
+
 
 
