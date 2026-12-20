@@ -74,6 +74,7 @@ LeetCode problem solutions organized by problem number range.
 | 724 | Find Pivot Index | Array, Prefix Sum | Completed |
 | 739 | Daily Temperatures | Monotonic Stack, Array | Completed |
 | 829 | Consecutive Numbers Sum | Math | Completed |
+| 933 | Number of Recent Calls | Queue, Sliding Window | Completed |
 
 ### Problems 1000-9999
 
