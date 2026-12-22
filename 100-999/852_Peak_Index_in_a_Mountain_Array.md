@@ -1,4 +1,5 @@
-My 1st solution is hacky and works well with given constraints of this question.
+My 1st solution is hacky and works well with given constraints of this question. Also it is not guranteed to pass each test cases. even though on submit it passed all the leetcode testcases it is harful. consider a mountain array 1,2,3,4. the below code will always stuck
+at mid = 2. So, I am dropping the solution totally. Strictly follow the next solution
 
 ```
 class Solution {
