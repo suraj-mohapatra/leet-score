@@ -60,6 +60,7 @@ LeetCode problem solutions organized by problem number range.
 | 268 | Missing Number | Array, Math | Completed |
 | 270 | Closest Binary Search Tree Value | Binary Search Tree, Double Precision | Completed |
 | 283 | Move Zeroes | Array, Two Pointers | Completed |
+| 319 | Bulb Switcher | Math, Square Root | Completed |
 | 344 | Reverse String | Array, Two Pointers | Completed |
 | 345 | Reverse Vowels of a String | String, Two Pointers | Completed |
 | 367 | Valid Perfect Square | Binary Search, Math | Completed |
@@ -91,6 +92,7 @@ LeetCode problem solutions organized by problem number range.
 | 3438 | Find Valid Pair of Adjacent Digits in String | Hash Map, String | Completed |
 | 3452 | Sum of Good Numbers | Array Traversal | Completed |
 | 3561 | Resulting String After Adjacent Removals | String, Stack | Completed |
+| 3842 | Toggle Light Bulbs | Hash Set, Array | Completed |
 | 4020 | Elevator Requests I | Array Traversal, Math | Completed |
 
 ### Miscellaneous
